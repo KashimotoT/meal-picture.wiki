@@ -10,3 +10,4 @@
 * PHP7.2
 * MariaDB 10.1
 * Apache
+* Laravel5.5.22
